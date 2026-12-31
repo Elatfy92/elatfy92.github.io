@@ -1,0 +1,122 @@
+[
+  {
+    "id": "delay-eot",
+    "en": {
+      "title": "Forensic delay analysis & EOT claims",
+      "what": "Independent analysis of what delayed the project, by how much, and what time the contract allows for it.",
+      "who": "Contractors, subcontractors and employers preparing, assessing or defending an extension of time claim.",
+      "deliverables": ["Records review and event chronology", "Delay analysis under the SCL Protocol 2017 and AACE RP 29R-03", "EOT narrative with an evidence index", "Critical review of the other side's claim"]
+    },
+    "ar": {
+      "title": "تحليل التأخير ومطالبات تمديد المدة",
+      "what": "تحليل مستقل لأسباب تأخر المشروع ومقدار كل تأخير، وما يتيحه العقد من تمديد للمدة.",
+      "who": "المقاولون ومقاولو الباطن وأصحاب العمل عند إعداد مطالبة تمديد مدة أو تقييمها أو الرد عليها.",
+      "deliverables": ["مراجعة السجلات والتسلسل الزمني للأحداث", "تحليل التأخير وفق بروتوكول SCL لعام 2017 وAACE RP 29R-03", "تقرير سردي للمطالبة مع فهرس للأدلة", "مراجعة نقدية لمطالبة الطرف الآخر"]
+    }
+  },
+  {
+    "id": "schedule",
+    "en": {
+      "title": "Schedule development, review & recovery (P6)",
+      "what": "Primavera P6 schedules built from the scope and method, or a clear review of the one you already have.",
+      "who": "Project teams that need an approvable baseline, a dependable update, or a way back to the completion date.",
+      "deliverables": ["Baseline schedule and basis of schedule", "Schedule health check, including DCMA 14-point", "Update review with critical path commentary", "Recovery schedule with options compared"]
+    },
+    "ar": {
+      "title": "إعداد البرامج الزمنية ومراجعتها وخطط التعافي (P6)",
+      "what": "برامج زمنية على Primavera P6 مبنية على نطاق العمل وطريقة التنفيذ، أو مراجعة واضحة لبرنامجكم الحالي.",
+      "who": "فرق المشاريع التي تحتاج إلى برنامج أساسي قابل للاعتماد، أو تحديث موثوق، أو خطة للعودة إلى تاريخ الإنجاز.",
+      "deliverables": ["البرنامج الأساسي ووثيقة أسس البرنامج", "فحص جودة البرنامج، شاملًا فحص DCMA ذا الأربع عشرة نقطة", "مراجعة التحديثات مع شرح المسار الحرج", "برنامج تعافٍ مع مقارنة البدائل"]
+    }
+  },
+  {
+    "id": "controls-pmo",
+    "en": {
+      "title": "Project controls setup / PMO",
+      "what": "The procedures, structures and reporting cycle that let planning, progress and cost work from one set of numbers.",
+      "who": "Companies starting a major project, or setting up a project controls department or PMO.",
+      "deliverables": ["Project controls execution plan", "WBS, CBS and coding structures", "Progress measurement system", "Report templates, KPI set and reporting calendar"]
+    },
+    "ar": {
+      "title": "تأسيس منظومة التحكم بالمشاريع / مكتب إدارة المشاريع",
+      "what": "الإجراءات والهياكل ودورة التقارير التي تجعل التخطيط والتقدم والتكلفة تعمل على أرقام موحدة.",
+      "who": "الشركات التي تبدأ مشروعًا كبيرًا، أو تؤسس إدارة للتحكم بالمشاريع أو مكتبًا لإدارة المشاريع.",
+      "deliverables": ["خطة تنفيذ التحكم بالمشروع", "هياكل WBS وCBS وأنظمة الترميز", "نظام قياس التقدم", "نماذج التقارير ومؤشرات الأداء والجدول الدوري للتقارير"]
+    }
+  },
+  {
+    "id": "cost-evm",
+    "en": {
+      "title": "Cost control & Earned Value",
+      "what": "Budget, commitments, actuals and progress brought together to show where the final cost is heading.",
+      "who": "Project and commercial managers who need a forecast they can explain to leadership.",
+      "deliverables": ["Control budget and cost baseline", "Earned value setup: SPI, CPI, EAC", "Monthly cost report and variance analysis", "Cash flow forecast"]
+    },
+    "ar": {
+      "title": "ضبط التكلفة والقيمة المكتسبة",
+      "what": "ربط الميزانية والارتباطات والتكلفة الفعلية بالتقدم لمعرفة اتجاه التكلفة النهائية.",
+      "who": "مديرو المشاريع والمديرون التجاريون الذين يحتاجون إلى توقعات يمكن شرحها للإدارة.",
+      "deliverables": ["ميزانية الضبط وخط أساس التكلفة", "إعداد نظام القيمة المكتسبة: SPI وCPI وEAC", "تقرير التكلفة الشهري وتحليل الانحرافات", "توقعات التدفق النقدي"]
+    }
+  },
+  {
+    "id": "risk-qsra",
+    "en": {
+      "title": "Risk management & schedule risk analysis",
+      "what": "A risk register people use, linked to a schedule model that tests how likely the completion date is.",
+      "who": "Teams setting contingency, preparing a bid, or asked how confident they are in a date.",
+      "deliverables": ["Risk workshop and register", "Schedule risk model (Monte Carlo)", "P50 and P80 dates with the main drivers", "Contingency recommendation"]
+    },
+    "ar": {
+      "title": "إدارة المخاطر وتحليل مخاطر البرنامج الزمني",
+      "what": "سجل مخاطر عملي مرتبط بنموذج زمني يختبر احتمال تحقيق تاريخ الإنجاز.",
+      "who": "الفرق التي تحدد الاحتياطي، أو تعد عطاءً، أو تُسأل عن مدى الثقة في تاريخ معين.",
+      "deliverables": ["ورشة تحديد المخاطر وسجل المخاطر", "نموذج مخاطر البرنامج الزمني (Monte Carlo)", "تواريخ P50 وP80 مع أهم العوامل المؤثرة", "توصية بشأن الاحتياطي"]
+    }
+  },
+  {
+    "id": "contract-commercial",
+    "en": {
+      "title": "Contract & commercial support",
+      "what": "Day-to-day support with FIDIC administration, variations and quantity surveying.",
+      "who": "Contractors and subcontractors who need notices, variations and valuations handled on time.",
+      "deliverables": ["Obligations and notice register", "Variation assessment and pricing", "Measurement and interim valuations", "Contract correspondence drafts"]
+    },
+    "ar": {
+      "title": "الدعم التعاقدي والتجاري",
+      "what": "دعم يومي في إدارة عقود FIDIC وأوامر التغيير وحصر الكميات.",
+      "who": "المقاولون ومقاولو الباطن الذين يحتاجون إلى إصدار الإشعارات وأوامر التغيير والمستخلصات في مواعيدها.",
+      "deliverables": ["سجل الالتزامات والإشعارات", "تقييم أوامر التغيير وتسعيرها", "حصر الكميات والمستخلصات الدورية", "مسودات المراسلات التعاقدية"]
+    }
+  },
+  {
+    "id": "ai-training",
+    "en": {
+      "title": "AI for project controls: corporate workshops",
+      "what": "Practical team training on using AI in planning, reporting and claims work, with data privacy and human checks built in.",
+      "who": "Project controls, planning and commercial teams in contractors, consultancies and client organisations.",
+      "deliverables": ["Workshop shaped around your team's tasks", "Exercises on sample data, never your confidential files", "Prompt and workflow library", "Guide to safe use and checking"]
+    },
+    "ar": {
+      "title": "الذكاء الاصطناعي في التحكم بالمشاريع: ورش عمل للشركات",
+      "what": "تدريب عملي للفرق على استخدام الذكاء الاصطناعي في التخطيط والتقارير والمطالبات، مع مراعاة خصوصية البيانات والمراجعة البشرية.",
+      "who": "فرق التحكم بالمشاريع والتخطيط والفرق التجارية لدى المقاولين والاستشاريين والجهات المالكة.",
+      "deliverables": ["ورشة مصممة حول مهام فريقكم", "تمارين على بيانات تجريبية، لا على ملفاتكم السرية", "مكتبة أوامر ومسارات عمل جاهزة", "دليل للاستخدام الآمن والتحقق"]
+    }
+  },
+  {
+    "id": "courses-mentoring",
+    "en": {
+      "title": "Courses & mentoring",
+      "what": "Structured learning and one-to-one guidance for engineers building a career in project controls.",
+      "who": "Planners, cost and site engineers moving into project controls, claims or commercial roles.",
+      "deliverables": ["Learning plan based on your current level", "Practice on a fictional project", "Feedback on your work", "Career and CV guidance"]
+    },
+    "ar": {
+      "title": "الدورات والإرشاد المهني",
+      "what": "تعلّم منظم وإرشاد فردي للمهندسين الذين يبنون مسارهم المهني في التحكم بالمشاريع.",
+      "who": "مهندسو التخطيط والتكلفة والموقع المنتقلون إلى التحكم بالمشاريع أو المطالبات أو العمل التجاري.",
+      "deliverables": ["خطة تعلّم حسب مستواك الحالي", "تطبيق عملي على مشروع افتراضي", "ملاحظات على أعمالك", "توجيه مهني ومراجعة السيرة الذاتية"]
+    }
+  }
+]
