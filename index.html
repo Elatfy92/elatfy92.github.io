@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Set language before first paint so Arabic visitors never see the page flip. */
+(function(){var q=new URLSearchParams(location.search).get('lang'),s;try{s=localStorage.getItem('lang')}catch(e){}
+var l=q||s||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en');l=l==='ar'?'ar':'en';
+document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.documentElement.classList.add('js');})();
+</script>
+<title>Ehssan Elatfy MRICS | Project Controls, Delay Analysis &amp; EOT Claims</title>
+<meta name="description" content="Project Controls Manager in Riyadh. Forensic delay analysis, EOT claims, Primavera P6 planning, cost control and AI for project controls teams.">
+<!-- SITE ADDRESS: if you move to your own domain, replace https://elatfy92.github.io/ everywhere in this file. See README. -->
+<link rel="canonical" href="https://elatfy92.github.io/">
+<link rel="alternate" hreflang="en" href="https://elatfy92.github.io/?lang=en">
+<link rel="alternate" hreflang="ar" href="https://elatfy92.github.io/?lang=ar">
+<meta property="og:url" content="https://elatfy92.github.io/">
+<meta property="og:image" content="https://elatfy92.github.io/assets/og.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ehssan Elatfy MRICS | Project Controls Manager">
+<meta property="og:description" content="Forensic delay analysis, EOT claims, planning and cost control for complex infrastructure projects.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ehssan Elatfy MRICS, Project Controls Manager, Riyadh">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2238">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="data/translations.json" as="fetch" crossorigin>
+<link rel="preload" href="data/services.json" as="fetch" crossorigin>
+<link rel="preload" href="data/videos.json" as="fetch" crossorigin>
+<link rel="preload" href="data/config.json" as="fetch" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ehssan Elatfy","alternateName":"إحسان العطفي","honorificSuffix":"MRICS","jobTitle":"Project Controls Manager","url":"https://elatfy92.github.io/","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/in/ehssan-elatfy92/","https://www.youtube.com/@MasteringProjectControls"],"knowsAbout":["Forensic delay analysis","Extension of time claims","Primavera P6","Earned value management","FIDIC contracts"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#0B7A75"/><rect x="7" y="9" width="12" height="5" fill="#fff"/><rect x="13" y="18" width="12" height="5" fill="#fff" opacity=".7"/></svg>
+      <span data-i18n="brand">Ehssan Elatfy</span>
+    </a>
+    <nav id="menu" data-i18n-label="menu">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#cv" data-i18n="nav.cv">CV</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#channel" data-i18n="nav.channel">Channel</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <button type="button" class="lang" id="lang"></button>
+    <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" data-i18n="menu">Menu</button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1><span data-i18n="hero.name">Ehssan Elatfy</span> <span class="post" dir="ltr">MRICS</span></h1>
+        <p class="hero-title" data-i18n="hero.title">Project Controls Manager, Riyadh</p>
+        <p class="hero-value" data-i18n="hero.value">I plan complex infrastructure projects, measure where they really stand, and show what delayed them.</p>
+        <div class="actions">
+          <a class="btn solid" href="#services" data-i18n="hero.cta1">Work with us</a>
+          <a class="btn ghost" href="#channel" data-i18n="hero.cta2">Watch the channel</a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/ehssan.webp" width="640" height="800" data-i18n-alt="hero.photo" alt="Portrait of Ehssan Elatfy" fetchpriority="high">
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2 data-i18n="about.h">From site engineer to delay analyst</h2>
+        <p data-i18n="about.p1">I started on site in Egypt, building diaphragm walls and following tunnel boring machines under Port Said. That is where I learned how work really gets built, and why programmes slip.</p>
+        <p data-i18n="about.p2">I then spent six years on the Julius Nyerere Hydropower Project in Tanzania, first building its baseline and earned value system, then leading forensic planning and claims. Today I manage project controls in Riyadh.</p>
+        <p data-i18n="about.p3">I am a civil engineer with an MBA and a Chartered Member of the Royal Institution of Chartered Surveyors. I also use AI in controls work every day, with one rule: AI assists, engineers decide.</p>
+      </div>
+      <dl class="stats">
+        <div><dt data-i18n="stat1.l">years on mega-infrastructure projects</dt><dd><bdi dir="ltr" data-i18n="stat1.n">13+</bdi></dd></div>
+        <div><dt data-i18n="stat2.l">regions: Egypt, East Africa and the Gulf</dt><dd><bdi dir="ltr" data-i18n="stat2.n">3</bdi></dd></div>
+        <div><dt data-i18n="stat3.l">combined value of two past projects: Julius Nyerere and Port Said Tunnels</dt><dd><bdi dir="ltr" data-i18n="stat3.n">$3.9B</bdi></dd></div>
+        <div><dt data-i18n="stat4.l">Chartered Member of RICS since November 2026</dt><dd><bdi dir="ltr" data-i18n="stat4.n">MRICS</bdi></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="cv" class="tint">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2 data-i18n="cv.h">A career, scheduled like a project</h2>
+          <p class="lead" data-i18n="cv.lead">Each role is an activity, grouped by project. Select any row to open its record.</p>
+        </div>
+        <a class="btn solid" id="cv-dl" href="assets/Ehssan-Elatfy-CV.pdf" download data-i18n="cv.download">Download CV (PDF)</a>
+      </div>
+      <nav class="subnav" data-i18n-label="cv.jump">
+        <a href="#timeline" data-i18n="cv.t.timeline">Timeline</a>
+        <a href="#projects" data-i18n="cv.t.projects">Projects</a>
+        <a href="#skills" data-i18n="cv.t.skills">Skills</a>
+        <a href="#certs" data-i18n="cv.t.certs">Certifications</a>
+        <a href="#methods" data-i18n="cv.t.methods">Delay methods</a>
+        <a href="#data" data-i18n="cv.t.data">Data &amp; 4D</a>
+      </nav>
+
+      <div id="timeline">
+        <div class="legend" aria-hidden="true">
+          <span><i class="k-field"></i><b data-i18n="cv.k.field">Site engineering</b></span>
+          <span><i class="k-plan"></i><b data-i18n="cv.k.plan">Planning and claims</b></span>
+          <span><i class="k-lead"></i><b data-i18n="cv.k.lead">Controls leadership</b></span>
+          <span><i class="k-study"></i><b data-i18n="cv.k.study">Study</b></span>
+          <span><i class="k-ms"></i><b data-i18n="cv.milestone">Milestone</b></span>
+          <span class="only-wide"><i class="k-link"></i><b data-i18n="cv.k.link">Career path</b></span>
+        </div>
+        <div class="gantt" id="gantt"></div>
+        <div class="record" id="record" aria-live="polite"></div>
+      </div>
+
+      <div id="projects" class="sub">
+        <h3 class="big" data-i18n="projects.h">Projects and the questions they asked</h3>
+        <div class="projects" id="project-list"></div>
+      </div>
+
+      <div id="skills" class="sub">
+        <h3 class="big" data-i18n="skills.h">Skills</h3>
+        <div class="skills" id="skill-list"></div>
+      </div>
+
+      <div id="certs" class="sub">
+        <h3 class="big" data-i18n="certs.h">Certifications and education</h3>
+        <ul class="certs" id="cert-list"></ul>
+        <p class="muted" data-i18n="certs.lang">Languages: Arabic (native), English (fluent)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods">
+    <div class="wrap">
+      <h2 data-i18n="methods.h">Delay analysis, shown working</h2>
+      <p class="lead" data-i18n="methods.lead">The right method depends on the records, the contract and the question being asked. These are the ones I use, with their AACE RP 29R-03 references.</p>
+      <div class="methods">
+        <div>
+          <ul class="mlist" id="method-list"></ul>
+          <p class="muted small" data-i18n="methods.std">Standards: SCL Delay and Disruption Protocol (2nd ed., 2017), AACE RP 29R-03, AACE RP 10S-90, FIDIC</p>
+        </div>
+        <div class="panel" id="tia">
+          <div class="panel-h"><h3 data-i18n="tia.h">Try it: Time Impact Analysis</h3><span data-i18n="tia.sub">Illustrative network, not project data</span></div>
+          <div class="tia-ctrl">
+            <div>
+              <span class="lab" id="tgt-lab" data-i18n="tia.target">The delay event hits</span>
+              <div class="seg" role="group" aria-labelledby="tgt-lab">
+                <button type="button" id="tgt-b" aria-pressed="true" data-i18n="tia.b">B, critical</button>
+                <button type="button" id="tgt-d" aria-pressed="false" data-i18n="tia.d">D, 25 days float</button>
+              </div>
+            </div>
+            <div>
+              <label class="lab" for="tia-days"><span data-i18n="tia.dur">Event duration</span>: <output id="tia-out" for="tia-days"></output></label>
+              <input type="range" id="tia-days" min="0" max="60" step="5" value="20" dir="ltr">
+            </div>
+          </div>
+          <div class="tia-chart" id="tia-chart"></div>
+          <div class="legend small" aria-hidden="true">
+            <span><i class="t-c"></i><b data-i18n="tia.k1">Critical</b></span>
+            <span><i class="t-n"></i><b data-i18n="tia.k2">Not critical</b></span>
+            <span><i class="t-e"></i><b data-i18n="tia.k3">Delay event</b></span>
+            <span><i class="t-f"></i><b data-i18n="tia.k4">Float</b></span>
+          </div>
+          <dl class="kpis" aria-live="polite">
+            <div><dt data-i18n="tia.o1">Completion</dt><dd id="o-comp"></dd></div>
+            <div><dt data-i18n="tia.o2">Float used</dt><dd id="o-float"></dd></div>
+            <div><dt data-i18n="tia.o3">Delay to completion</dt><dd id="o-eot"></dd></div>
+          </dl>
+          <p class="note" data-i18n="tia.note">Actual entitlement also depends on concurrency, float ownership under the contract and the quality of the records.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <h2 data-i18n="data.h">From a P6 export to the director's desk</h2>
+      <p class="lead" data-i18n="data.lead">I build the reporting myself: schedule and site data go in, checked numbers come out. One status date drives the S-curve, the model and the KPIs, so they always agree.</p>
+      <ol class="pipe" id="pipe"></ol>
+      <div class="panel" id="lx">
+        <div class="panel-h"><h3 data-i18n="lx.title">Linked dashboard and 4D model</h3><span data-i18n="lx.sample">Fictional 380/132 kV substation. All activities, dates and quantities are invented.</span></div>
+        <div class="lx-grid">
+          <div class="lx-model">
+            <div id="m3d" class="m3d">
+              <div class="m-start" id="m-start">
+                <button type="button" class="btn solid" id="m-load" data-i18n="lx.load">Load the 3D model</button>
+                <p class="small muted" id="m-note" role="status" data-i18n="lx.loadnote">Loads a 3D library (about 150 KB) from a public CDN.</p>
+              </div>
+            </div>
+            <div class="m-zoom" id="m-zoom" hidden>
+              <button type="button" id="z-in" data-i18n-label="lx.zoomin">+</button>
+              <button type="button" id="z-out" data-i18n-label="lx.zoomout">−</button>
+            </div>
+            <div class="legend small pad">
+              <span><i class="d-ns"></i><b data-i18n="lx.ns">Not started</b></span>
+              <span><i class="d-wip"></i><b data-i18n="lx.wip">In progress</b></span>
+              <span><i class="d-done"></i><b data-i18n="lx.done">Complete</b></span>
+              <span><i class="d-late"></i><b data-i18n="lx.late">Over 10 points behind</b></span>
+            </div>
+          </div>
+          <div class="lx-side">
+            <dl class="kpis four">
+              <div><dt data-i18n="lx.planned">Planned</dt><dd id="k-pl"></dd></div>
+              <div><dt id="k-aclab"></dt><dd id="k-ac"></dd></div>
+              <div><dt data-i18n="lx.variance">Variance</dt><dd><bdi dir="ltr" id="k-va"></bdi></dd></div>
+              <div><dt>SPI</dt><dd id="k-spi"></dd></div>
+            </dl>
+            <div class="scurve">
+              <p class="small" data-i18n="lx.scurve">S-curve, weighted physical progress</p>
+              <svg id="sc" viewBox="0 0 420 210" role="img" direction="ltr" data-i18n-label="lx.scurve"></svg>
+              <div class="legend small" aria-hidden="true">
+                <span><i class="l-bl"></i><b data-i18n="lx.baseline">Baseline</b></span>
+                <span><i class="l-ac"></i><b data-i18n="lx.actual">Actual</b></span>
+                <span><i class="l-fc"></i><b data-i18n="lx.forecast">Forecast</b></span>
+              </div>
+            </div>
+            <div class="obj" id="obj"></div>
+          </div>
+        </div>
+        <div class="lx-ctrl">
+          <button type="button" class="btn solid sm" id="lx-play"></button>
+          <button type="button" class="btn line sm" id="lx-dd" data-i18n="lx.dd">Data date</button>
+          <label for="lx-t" class="sr" data-i18n="lx.status">Status date</label>
+          <input type="range" id="lx-t" min="0" max="16.5" step="0.05" value="9.45" dir="ltr">
+          <output id="lx-out" for="lx-t"></output>
+        </div>
+        <div class="olist" id="olist" role="group" data-i18n-label="lx.objects"></div>
+        <p class="note" data-i18n="lx.hint">Drag to turn, use the buttons to zoom, select an object to see its activity.</p>
+      </div>
+      <div class="built">
+        <div><h3 class="big" data-i18n="built.h">Built by me: a project controls toolkit</h3><p data-i18n="built.p">A single-file, offline app that reads Primavera P6 exports and checks a programme the way a reviewer would. No data leaves the machine. A demo with a sample schedule is available on request.</p></div>
+        <ul id="built-list" class="dots"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="tint">
+    <div class="wrap">
+      <h2 data-i18n="services.h">Services</h2>
+      <p class="lead" data-i18n="services.lead">Delivered by Ehssan with a network of vetted specialists.</p>
+      <div class="services" id="service-list"></div>
+    </div>
+  </section>
+
+  <section id="channel" class="dark">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2 data-i18n="channel.h">Mastering Project Controls</h2>
+          <p class="lead" data-i18n="channel.lead">My YouTube channel, in Arabic: 12 seasons, one fictional practice project from first WBS to extension of time claim. Each season answers one question every project manager asks.</p>
+        </div>
+        <div class="actions">
+          <a class="btn solid" data-link="youtube" target="_blank" rel="noopener" data-i18n="channel.yt">Open the channel on YouTube</a>
+          <a class="btn ghost" data-link="linkedin" target="_blank" rel="noopener" data-i18n="channel.li">Follow on LinkedIn</a>
+        </div>
+      </div>
+      <div class="seasons" id="season-list"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2 data-i18n="contact.h">Tell me about your project</h2>
+        <p class="lead" data-i18n="contact.lead">A few lines are enough to start. Please don't include confidential documents or data.</p>
+        <dl class="reach" id="reach"></dl>
+      </div>
+      <form id="form" novalidate>
+        <div class="two">
+          <div class="field"><label for="f-name" data-i18n="form.name">Name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+          <div class="field"><label for="f-email" data-i18n="form.email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+          <div class="field"><label for="f-company" data-i18n="form.company">Company (optional)</label><input id="f-company" name="company" autocomplete="organization"></div>
+          <div class="field"><label for="f-service" data-i18n="form.service">Service of interest</label><select id="f-service" name="service"></select></div>
+        </div>
+        <div class="field"><label for="f-message" data-i18n="form.message">Message</label><textarea id="f-message" name="message" rows="6" required aria-describedby="e-message"></textarea><p class="err" id="e-message"></p></div>
+        <div class="hp" aria-hidden="true"><label>Leave this box empty <input type="checkbox" id="f-botcheck" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+        <button type="submit" class="btn solid" id="f-send" data-i18n="form.send">Send message</button>
+        <p class="status" id="f-status" role="status"></p>
+        <p class="small muted" data-i18n="form.privacy">Privacy: your details are used only to answer you. The form is delivered to my inbox by Web3Forms. This site sets no advertising or tracking cookies.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p data-i18n="footer.note">Educational content, not legal or contractual advice; independent of RICS, PMI and other bodies named.</p>
+    <p>© <span id="year">2027</span> <span data-i18n="brand">Ehssan Elatfy</span></p>
+  </div>
+</footer>
+<noscript><p class="fatal">This site needs JavaScript for the CV, services and contact form. LinkedIn: linkedin.com/in/ehssan-elatfy92</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
